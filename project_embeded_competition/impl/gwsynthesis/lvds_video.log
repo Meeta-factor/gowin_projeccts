@@ -1,0 +1,148 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\fifo_hs\fifo_hs.v'
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\grey.v'
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\LVDS71RX_1CLK8DATA.v'
+Analyzing included file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\lvds_7to1_rx_defines.v'("E:\Gowin\workspace\project\src\lvds_7to1_rx\LVDS71RX_1CLK8DATA.v":2)
+Back to file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\LVDS71RX_1CLK8DATA.v'("E:\Gowin\workspace\project\src\lvds_7to1_rx\LVDS71RX_1CLK8DATA.v":2)
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\bit_align_ctl.v'
+Analyzing included file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\lvds_7to1_rx_defines.v'("E:\Gowin\workspace\project\src\lvds_7to1_rx\bit_align_ctl.v":2)
+Back to file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\bit_align_ctl.v'("E:\Gowin\workspace\project\src\lvds_7to1_rx\bit_align_ctl.v":2)
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\gowin_rpll\LVDS_RX_rPLL.v'
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\lvds_7to1_rx_defines.v'
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\lvds_7to1_rx_top.v'
+Analyzing included file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\lvds_7to1_rx_defines.v'("E:\Gowin\workspace\project\src\lvds_7to1_rx\lvds_7to1_rx_top.v":22)
+Back to file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\lvds_7to1_rx_top.v'("E:\Gowin\workspace\project\src\lvds_7to1_rx\lvds_7to1_rx_top.v":22)
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\lvds_7to1_rx\word_align_ctl.v'
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\lvds_7to1_tx\gowin_rpll\LVDS_TX_rPLL.v'
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\lvds_7to1_tx\ip_gddr71tx.v'
+Analyzing included file 'E:\Gowin\workspace\project\src\lvds_7to1_tx\lvds_7to1_tx_defines.v'("E:\Gowin\workspace\project\src\lvds_7to1_tx\ip_gddr71tx.v":2)
+Back to file 'E:\Gowin\workspace\project\src\lvds_7to1_tx\ip_gddr71tx.v'("E:\Gowin\workspace\project\src\lvds_7to1_tx\ip_gddr71tx.v":2)
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\lvds_7to1_tx\lvds_7to1_tx_defines.v'
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\lvds_7to1_tx\lvds_7to1_tx_top.v'
+Analyzing included file 'E:\Gowin\workspace\project\src\lvds_7to1_tx\lvds_7to1_tx_defines.v'("E:\Gowin\workspace\project\src\lvds_7to1_tx\lvds_7to1_tx_top.v":25)
+Back to file 'E:\Gowin\workspace\project\src\lvds_7to1_tx\lvds_7to1_tx_top.v'("E:\Gowin\workspace\project\src\lvds_7to1_tx\lvds_7to1_tx_top.v":25)
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\lvds_video_top.v'
+Undeclared symbol 'rx_sclk', assumed default net type 'wire'("E:\Gowin\workspace\project\src\lvds_video_top.v":92)
+Undeclared symbol 'scan1_wire', assumed default net type 'wire'("E:\Gowin\workspace\project\src\lvds_video_top.v":310)
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\mini_led\SPI7001_pack\SPI7001_gowin.vp'
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\mini_led\led_part\led_pll\7001_rpll.v'
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\mini_led\sram_top_pack\sram_top_gowin_top_sim.v'
+Analyzing Verilog file 'E:\Gowin\workspace\project\src\rgb_rev.v'
+Analyzing Verilog file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_crc32.v'
+Analyzing Verilog file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'
+Analyzing included file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_define.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Back to file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Analyzing included file 'E:\Gowin\workspace\project\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_top_define.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Back to file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Analyzing included file 'E:\Gowin\workspace\project\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_init.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Back to file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Analyzing Verilog file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v'
+Analyzing included file 'E:\Gowin\workspace\project\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_top_define.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Back to file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Analyzing Verilog file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'
+Analyzing included file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_define.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'E:\Gowin\workspace\project\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_top_define.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'E:\Gowin\workspace\project\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_expression.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'E:\Gowin\workspace\project\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_parameter.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'E:\Gowin\workspace\project\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_init.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing Verilog file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v'
+Analyzing included file 'E:\Gowin\workspace\project\impl\gwsynthesis\RTL_GAO\ao_control\gw_con_top_define.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Back to file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Analyzing included file 'E:\Gowin\workspace\project\impl\gwsynthesis\RTL_GAO\ao_control\gw_con_parameter.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Back to file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Analyzing Verilog file 'E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\gw_jtag.v'
+Analyzing Verilog file 'E:\Gowin\workspace\project\impl\gwsynthesis\RTL_GAO\gw_gao_top.v'
+WARN  (EX3073) : Port 'promdout' remains unconnected for this instance("E:\Gowin\workspace\project\src\lvds_video_top.v":292)
+Compiling module 'lvds_video_top'("E:\Gowin\workspace\project\src\lvds_video_top.v":22)
+Compiling module 'LVDS_7to1_RX_Top'("E:\Gowin\workspace\project\src\lvds_7to1_rx\lvds_7to1_rx_top.v":24)
+Compiling module 'LVDS71RX_1CLK8DATA'("E:\Gowin\workspace\project\src\lvds_7to1_rx\LVDS71RX_1CLK8DATA.v":6)
+Compiling module 'LVDS_RX_rPLL'("E:\Gowin\workspace\project\src\lvds_7to1_rx\gowin_rpll\LVDS_RX_rPLL.v":9)
+Compiling module 'bit_align_ctl'("E:\Gowin\workspace\project\src\lvds_7to1_rx\bit_align_ctl.v":5)
+WARN  (EX2420) : Latch inferred for net 'next_state[3]'; We do not recommend the use of latches in FPGA designs, as they may lead to timing problems("E:\Gowin\workspace\project\src\lvds_7to1_rx\bit_align_ctl.v":126)
+Compiling module 'word_align_ctl'("E:\Gowin\workspace\project\src\lvds_7to1_rx\word_align_ctl.v":1)
+WARN  (EX3791) : Expression size 14 truncated to fit in target size 13("E:\Gowin\workspace\project\src\lvds_video_top.v":191)
+WARN  (EX3791) : Expression size 14 truncated to fit in target size 13("E:\Gowin\workspace\project\src\lvds_video_top.v":207)
+WARN  (EX3791) : Expression size 14 truncated to fit in target size 13("E:\Gowin\workspace\project\src\lvds_video_top.v":219)
+WARN  (EX3791) : Expression size 14 truncated to fit in target size 13("E:\Gowin\workspace\project\src\lvds_video_top.v":230)
+Compiling module 'LVDS_7to1_TX_Top'("E:\Gowin\workspace\project\src\lvds_7to1_tx\lvds_7to1_tx_top.v":27)
+Compiling module 'LVDS_TX_rPLL'("E:\Gowin\workspace\project\src\lvds_7to1_tx\gowin_rpll\LVDS_TX_rPLL.v":9)
+Compiling module 'ip_gddr71tx'("E:\Gowin\workspace\project\src\lvds_7to1_tx\ip_gddr71tx.v":4)
+Compiling module 'SPI7001_25M_1M_rPLL'("E:\Gowin\workspace\project\src\mini_led\led_part\led_pll\7001_rpll.v":10)
+Compiling module 'sram_top_gowin_top'("E:\Gowin\workspace\project\src\mini_led\sram_top_pack\sram_top_gowin_top_sim.v":8)
+Compiling module 'SPI7001_gowin_top'("E:\Gowin\workspace\project\src\mini_led\SPI7001_pack\SPI7001_gowin.vp":7)
+Compiling module '**'("E:\Gowin\workspace\project\src\mini_led\SPI7001_pack\SPI7001_gowin.vp":2392)
+Compiling module 'grey'("E:\Gowin\workspace\project\src\grey.v":1)
+Compiling module 'rgb_rev'("E:\Gowin\workspace\project\src\rgb_rev.v":2)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("E:\Gowin\workspace\project\src\rgb_rev.v":561)
+Compiling module 'FIFO_HS_Top'("E:\Gowin\workspace\project\src\fifo_hs\fifo_hs.v":354)
+Compiling module '**'("E:\Gowin\workspace\project\src\fifo_hs\fifo_hs.v":353)
+WARN  (EX2565) : Input 'cnt_s[9]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_s[8]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_s[7]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_s[6]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_s[5]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_s[4]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_s[3]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_s[2]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_s[1]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_s[0]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_ms[9]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_ms[8]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_ms[7]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_ms[6]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_ms[5]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_ms[4]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_ms[3]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_ms[2]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_ms[1]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_ms[0]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_us[9]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_us[8]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_us[7]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_us[6]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_us[5]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_us[4]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_us[3]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_us[2]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_us[1]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+WARN  (EX2565) : Input 'cnt_us[0]' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\Gowin\workspace\project\src\lvds_video_top.v":311)
+Compiling module 'gw_gao'("E:\Gowin\workspace\project\impl\gwsynthesis\RTL_GAO\gw_gao_top.v":1)
+Compiling module 'GW_JTAG'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\gw_jtag.v":1)
+Compiling module '**'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Compiling module '**'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Compiling module '**'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Extracting RAM for identifier '**'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Compiling module '**'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_crc32.v":74)
+Compiling module '**'("E:\Gowin\Gowin_V1.9.10.02_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Trying to combine GAO to RTL design
+NOTE  (EX0101) : Current top module is "lvds_video_top"
+WARN  (EX0206) : Instance "rpll_inst" 's parameter "DEVICE" value invalid("E:\Gowin\workspace\project\src\lvds_7to1_rx\gowin_rpll\LVDS_RX_rPLL.v":42)
+WARN  (EX0206) : Instance "rpll_inst" 's parameter "DEVICE" value invalid("E:\Gowin\workspace\project\src\lvds_7to1_tx\gowin_rpll\LVDS_TX_rPLL.v":39)
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+WARN  (NL0002) : The module "bit_align_ctl" instantiated to "bit_aln_ctl_inst" is swept in optimizing("E:\Gowin\workspace\project\src\lvds_7to1_rx\lvds_7to1_rx_top.v":482)
+[95%] Generate netlist file "E:\Gowin\workspace\project\impl\gwsynthesis\lvds_video.vg" completed
+WARN  (CK3000) : Can't calculate clocks' relationship between: "LVDS_7to1_RX_Top_inst/lvds_71_rx/Inst6_CLKDIVC/CLKOUT.default_gen_clk" and "SPI7001_25M_1M_rPLL_inst/rpll_inst/CLKOUT.default_gen_clk"
+WARN  (CK3000) : Can't calculate clocks' relationship between: "SPI7001_25M_1M_rPLL_inst/rpll_inst/CLKOUT.default_gen_clk" and "LVDS_7to1_RX_Top_inst/lvds_71_rx/Inst6_CLKDIVC/CLKOUT.default_gen_clk"
+[100%] Generate report file "E:\Gowin\workspace\project\impl\gwsynthesis\lvds_video_syn.rpt.html" completed
+GowinSynthesis finish

@@ -1,0 +1,17 @@
+-d E:\Gowin\workspace\project\impl\gwsynthesis\lvds_video.vg
+-p GW2A-55C-PBGA484-8
+-pn GW2A-LV55PG484C8/I7
+-cst E:\Gowin\workspace\project\src\lvds_video.cst
+-cfg E:\Gowin\workspace\project\impl\pnr\device.cfg
+-sdc E:\Gowin\workspace\project\src\lvds_video.sdc
+-gao_crc 0000001101111010
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-convert_sdp32_36_to_sdp16_18
+-correct_hold 1
+-route_maxfan 23
+-global_freq 100.000
+-rtl_gao

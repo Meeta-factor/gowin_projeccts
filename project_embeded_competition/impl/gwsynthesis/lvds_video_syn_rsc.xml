@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="lvds_video_top" Register="53" Lut="57" Ssram="7" T_Register="1875(53)" T_Alu="378(0)" T_Lut="1883(57)" T_MULT9X9="3(0)" T_Bsram="7(0)" T_Ssram="7(7)">
+    <SubModule name="LVDS_7to1_RX_Top_inst" Register="49" Alu="17" Lut="30" T_Register="57(49)" T_Alu="17(17)" T_Lut="45(30)">
+        <SubModule name="lvds_71_rx" Lut="1" T_Lut="1(1)">
+            <SubModule name="LVDS_RX_rPLL_inst"/>
+        </SubModule>
+        <SubModule name="wd_aln_ctl_inst" Register="8" Lut="14" T_Register="8(8)" T_Lut="14(14)"/>
+    </SubModule>
+    <SubModule name="LVDS_7to1_TX_Top_inst" Lut="1" T_Lut="1(1)">
+        <SubModule name="LVDS_TX_rPLL_inst"/>
+        <SubModule name="ip_gddr71tx_inst"/>
+    </SubModule>
+    <SubModule name="SPI7001_25M_1M_rPLL_inst"/>
+    <SubModule name="u2" Register="216" Lut="192" Bsram="2" T_Register="216(216)" T_Lut="192(192)" T_Bsram="2(2)"/>
+    <SubModule name="u3" Register="307" Lut="461" T_Register="307(307)" T_Lut="461(461)"/>
+    <SubModule name="grey_inst" Register="30" Alu="13" MULT9X9="3" T_Register="30(30)" T_Alu="13(13)" T_MULT9X9="3(3)"/>
+    <SubModule name="rgb_rev_inst" Register="716" Alu="326" Lut="608" T_Register="758(716)" T_Alu="335(326)" T_Lut="668(608)" T_Bsram="1(0)">
+        <SubModule name="FIFO_HS_Top_inst" Register="42" Alu="9" Lut="60" Bsram="1" T_Register="42(42)" T_Alu="9(9)" T_Lut="60(60)" T_Bsram="1(1)"/>
+    </SubModule>
+    <SubModule name="gw_gao_inst_0" Register="454" Alu="13" Lut="459" Bsram="4" T_Register="454(454)" T_Alu="13(13)" T_Lut="459(459)" T_Bsram="4(4)"/>
+</Module>

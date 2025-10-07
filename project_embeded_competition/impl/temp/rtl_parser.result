@@ -1,0 +1,152 @@
+[
+ {
+  "InstFile" : "E:/Gowin/workspace/project/src/lvds_video_top.v",
+  "InstLine" : 22,
+  "InstName" : "lvds_video_top",
+  "ModuleFile" : "E:/Gowin/workspace/project/src/lvds_video_top.v",
+  "ModuleLine" : 22,
+  "ModuleName" : "lvds_video_top",
+  "SubInsts" : [
+   {
+    "InstFile" : "E:/Gowin/workspace/project/src/lvds_video_top.v",
+    "InstLine" : 82,
+    "InstName" : "LVDS_7to1_RX_Top_inst",
+    "ModuleFile" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/lvds_7to1_rx_top.v",
+    "ModuleLine" : 24,
+    "ModuleName" : "LVDS_7to1_RX_Top",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/lvds_7to1_rx_top.v",
+      "InstLine" : 409,
+      "InstName" : "lvds_71_rx",
+      "ModuleFile" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/LVDS71RX_1CLK8DATA.v",
+      "ModuleLine" : 6,
+      "ModuleName" : "LVDS71RX_1CLK8DATA",
+      "SubInsts" : [
+       {
+        "InstFile" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/LVDS71RX_1CLK8DATA.v",
+        "InstLine" : 509,
+        "InstName" : "LVDS_RX_rPLL_inst",
+        "ModuleFile" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/gowin_rpll/LVDS_RX_rPLL.v",
+        "ModuleLine" : 9,
+        "ModuleName" : "LVDS_RX_rPLL"
+       }
+      ]
+     },
+     {
+      "InstFile" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/lvds_7to1_rx_top.v",
+      "InstLine" : 474,
+      "InstName" : "bit_aln_ctl_inst",
+      "ModuleFile" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/bit_align_ctl.v",
+      "ModuleLine" : 5,
+      "ModuleName" : "bit_align_ctl"
+     },
+     {
+      "InstFile" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/lvds_7to1_rx_top.v",
+      "InstLine" : 488,
+      "InstName" : "wd_aln_ctl_inst",
+      "ModuleFile" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/word_align_ctl.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "word_align_ctl"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/Gowin/workspace/project/src/lvds_video_top.v",
+    "InstLine" : 239,
+    "InstName" : "LVDS_7to1_TX_Top_inst",
+    "ModuleFile" : "E:/Gowin/workspace/project/src/lvds_7to1_tx/lvds_7to1_tx_top.v",
+    "ModuleLine" : 27,
+    "ModuleName" : "LVDS_7to1_TX_Top",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/Gowin/workspace/project/src/lvds_7to1_tx/lvds_7to1_tx_top.v",
+      "InstLine" : 152,
+      "InstName" : "LVDS_TX_rPLL_inst",
+      "ModuleFile" : "E:/Gowin/workspace/project/src/lvds_7to1_tx/gowin_rpll/LVDS_TX_rPLL.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "LVDS_TX_rPLL"
+     },
+     {
+      "InstFile" : "E:/Gowin/workspace/project/src/lvds_7to1_tx/lvds_7to1_tx_top.v",
+      "InstLine" : 258,
+      "InstName" : "ip_gddr71tx_inst",
+      "ModuleFile" : "E:/Gowin/workspace/project/src/lvds_7to1_tx/ip_gddr71tx.v",
+      "ModuleLine" : 4,
+      "ModuleName" : "ip_gddr71tx"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/Gowin/workspace/project/src/lvds_video_top.v",
+    "InstLine" : 267,
+    "InstName" : "SPI7001_25M_1M_rPLL_inst",
+    "ModuleFile" : "E:/Gowin/workspace/project/src/mini_led/led_part/led_pll/7001_rpll.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "SPI7001_25M_1M_rPLL"
+   },
+   {
+    "InstFile" : "E:/Gowin/workspace/project/src/lvds_video_top.v",
+    "InstLine" : 281,
+    "InstName" : "u2",
+    "ModuleFile" : "E:/Gowin/workspace/project/src/mini_led/sram_top_pack/sram_top_gowin_top_sim.v",
+    "ModuleLine" : 8,
+    "ModuleName" : "sram_top_gowin_top"
+   },
+   {
+    "InstFile" : "E:/Gowin/workspace/project/src/lvds_video_top.v",
+    "InstLine" : 294,
+    "InstName" : "u3",
+    "ModuleFile" : "E:/Gowin/workspace/project/src/mini_led/SPI7001_pack/SPI7001_gowin.vp",
+    "ModuleLine" : 7,
+    "ModuleName" : "SPI7001_gowin_top",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/Gowin/workspace/project/src/mini_led/SPI7001_pack/SPI7001_gowin.vp",
+      "InstLine" : 47,
+      "InstName" : "SPI7001_ins",
+      "ModuleFile" : "E:/Gowin/workspace/project/src/mini_led/SPI7001_pack/SPI7001_gowin.vp",
+      "ModuleLine" : 77,
+      "ModuleName" : "SPI7001"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/Gowin/workspace/project/src/lvds_video_top.v",
+    "InstLine" : 319,
+    "InstName" : "grey_inst",
+    "ModuleFile" : "E:/Gowin/workspace/project/src/grey.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "grey"
+   },
+   {
+    "InstFile" : "E:/Gowin/workspace/project/src/lvds_video_top.v",
+    "InstLine" : 338,
+    "InstName" : "rgb_rev_inst",
+    "ModuleFile" : "E:/Gowin/workspace/project/src/rgb_rev.v",
+    "ModuleLine" : 2,
+    "ModuleName" : "rgb_rev",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/Gowin/workspace/project/src/rgb_rev.v",
+      "InstLine" : 600,
+      "InstName" : "FIFO_HS_Top_inst",
+      "ModuleFile" : "E:/Gowin/workspace/project/src/fifo_hs/fifo_hs.v",
+      "ModuleLine" : 354,
+      "ModuleName" : "FIFO_HS_Top",
+      "SubInsts" : [
+       {
+        "InstFile" : "E:/Gowin/workspace/project/src/fifo_hs/fifo_hs.v",
+        "InstLine" : 375,
+        "InstName" : "fifo_inst",
+        "ModuleFile" : "E:/Gowin/workspace/project/src/fifo_hs/fifo_hs.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "~fifo.FIFO_HS_Top"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

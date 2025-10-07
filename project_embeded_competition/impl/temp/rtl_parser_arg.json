@@ -1,0 +1,82 @@
+{
+ "Device" : "GW2A-55C",
+ "Files" : [
+  {
+   "Path" : "E:/Gowin/workspace/project/src/fifo_hs/fifo_hs.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/grey.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/LVDS71RX_1CLK8DATA.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/bit_align_ctl.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/gowin_rpll/LVDS_RX_rPLL.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/lvds_7to1_rx_defines.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/lvds_7to1_rx_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/lvds_7to1_rx/word_align_ctl.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/lvds_7to1_tx/gowin_rpll/LVDS_TX_rPLL.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/lvds_7to1_tx/ip_gddr71tx.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/lvds_7to1_tx/lvds_7to1_tx_defines.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/lvds_7to1_tx/lvds_7to1_tx_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/lvds_video_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/mini_led/SPI7001_pack/SPI7001_gowin.vp",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/mini_led/led_part/led_pll/7001_rpll.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/mini_led/sram_top_pack/sram_top_gowin_top_sim.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Gowin/workspace/project/src/rgb_rev.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+  "src/lvds_7to1_tx",
+  "src/lvds_7to1_rx"
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "E:/Gowin/workspace/project/impl/temp/rtl_parser.result",
+ "Top" : "lvds_video_top",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}
